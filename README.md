@@ -1,16 +1,26 @@
-## Hi there 👋
+<!-- Nahraď všechna "USERNAME" svým GitHub uživatelským jménem. --> <h1 align="center">Hi, I'm USERNAME</h1> <p align="center"> Cybersecurity · Computer Networks · Cryptography · Mathematics · Machine Learning </p> <p align="center"> <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white" alt="Arch Linux" /> <img src="https://img.shields.io/badge/BlackArch-000000?style=flat&logo=linux&logoColor=red" alt="BlackArch" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C" /> </p>
+console
+$ whoami
+USERNAME — security-minded engineer who wants to understand systems from first principles
 
-<!--
-**d1g1talPr1nce/d1g1talPr1nce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$ cat focus.txt
+[security]   offensive & defensive security, exploitation, reverse engineering
+[networks]   protocols, packet analysis, network architecture
+[crypto]     cryptographic constructions and cryptanalysis
+[math]       the theory underneath all of the above
+[ml]         machine learning, from the math to the implementation
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ uname -a
+Arch Linux / BlackArch — because I like knowing what runs on my machine
+🔭 Currently working on
+<!-- Sem napiš 2–4 skutečné projekty s odkazem na repozitář. Například: - [aes-from-scratch](https://github.com/USERNAME/aes-from-scratch) — AES-128 implemented in C, tested against NIST vectors - [packet-sniffer](https://github.com/USERNAME/packet-sniffer) — raw-socket packet parser for Ethernet / IP / TCP - [nn-numpy](https://github.com/USERNAME/nn-numpy) — neural network with backpropagation derived by hand, NumPy only -->
+🔐 Cryptography & cryptanalysis experiments
+🌐 Network protocol analysis
+🧠 Machine learning built from the mathematical foundations up
+🏴 CTF & labs
+<!-- Pokud máš profil na Hack The Box / TryHackMe, nahraď odkazy, jinak sekci smaž. -->
+Hack The Box
+TryHackMe
+📊 GitHub stats
+<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&hide_border=true&theme=transparent" alt="Top languages" /> </p>
+<p align="center"><i>Understand the mechanism, find the weakness, build something better.</i></p>
