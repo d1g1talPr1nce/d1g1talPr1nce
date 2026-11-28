@@ -1,4 +1,4 @@
-<!-- Nahraď všechna "d1g1talPr1nce" svým GitHub uživatelským jménem. --> <h1 align="center">Hi, I'm d1g1talPr1nce</h1> <p align="center"> Cybersecurity · Computer Networks · Cryptography · Mathematics · Machine Learning </p> <p align="center"> <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white" alt="Arch Linux" /> <img src="https://img.shields.io/badge/BlackArch-000000?style=flat&logo=linux&logoColor=red" alt="BlackArch" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C" /> </p>
+<h1 align="center">Hi, I'm d1g1talPr1nce</h1> <p align="center"> Cybersecurity · Computer Networks · Cryptography · Mathematics · Machine Learning </p> <p align="center"> <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=archlinux&logoColor=white" alt="Arch Linux" /> <img src="https://img.shields.io/badge/BlackArch-000000?style=flat&logo=linux&logoColor=red" alt="BlackArch" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C" /> </p>
 console
 $ whoami
 d1g1talPr1nce — security-minded engineer who wants to understand systems from first principles
@@ -17,10 +17,8 @@ Arch Linux / BlackArch — because I like knowing what runs on my machine
 🔐 Cryptography & cryptanalysis experiments
 🌐 Network protocol analysis
 🧠 Machine learning built from the mathematical foundations up
-🏴 CTF & labs
-<!-- Pokud máš profil na Hack The Box / TryHackMe, nahraď odkazy, jinak sekci smaž. -->
-Hack The Box
-TryHackMe
+🏴 Labs & challenges
+<p> <a href="https://tryhackme.com/p/d1g1talPr1nce"><img src="https://img.shields.io/badge/TryHackMe-d1g1talPr1nce-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a> <a href="https://www.hackerrank.com/profile/d1g1talPr1nce"><img src="https://img.shields.io/badge/HackerRank-d1g1talPr1nce-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a> </p>
 📊 GitHub stats
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?d1g1talPr1nce=d1g1talPr1nce&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?d1g1talPr1nce=d1g1talPr1nce&layout=compact&hide_border=true&theme=transparent" alt="Top languages" /> </p>
+<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=d1g1talPr1nce&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d1g1talPr1nce&layout=compact&hide_border=true&theme=transparent" alt="Top languages" /> </p>
 <p align="center"><i>Understand the mechanism, find the weakness, build something better.</i></p>
