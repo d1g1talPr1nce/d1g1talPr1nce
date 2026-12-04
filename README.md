@@ -85,15 +85,6 @@ graph TD
 
 ---
 
-## ◈ Signal
-
-<p align="center">
-  <img height="165" src="./profile-summary-card-output/transparent/3-stats.svg" alt="GitHub stats" />
-  <img height="165" src="./profile-summary-card-output/transparent/1-repos-per-language.svg" alt="Top languages" />
-</p>
-
----
-
 <div align="center">
 
 <sub>·  ·  ·   ⟁   ·  ·  ·</sub>
