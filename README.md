@@ -78,10 +78,10 @@ graph TD
 
 ## ◈ Labs & Challenges
 
-<p>
+<br>
   <a href="https://tryhackme.com/p/d1g1talPr1nce"><img src="https://img.shields.io/badge/TryHackMe-d1g1talPr1nce-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
   <a href="https://www.hackerrank.com/profile/d1g1talPr1nce"><img src="https://img.shields.io/badge/HackerRank-d1g1talPr1nce-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
-</p>
+</div>
 
 ---
 
