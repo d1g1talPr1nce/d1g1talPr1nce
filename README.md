@@ -24,28 +24,6 @@
 
 ---
 
-## ◈ whoami
-
-```console
-$ whoami
-d1g1talPr1nce — security-minded engineer who wants to understand
-                systems from first principles
-
-$ cat focus.txt
-[security]   offensive & defensive security, exploitation, reverse engineering
-[crypto]     cryptographic constructions and cryptanalysis
-[networks]   protocols, packet analysis, network architecture
-[ml]         machine learning, from the math to the implementation
-[infotheory] entropy, information, and the limits of compression and secrecy
-[math]       the theory underneath all of the above
-
-$ uname -a
-Arch Linux / BlackArch · Hyprland · Wayland
-— because I like knowing what runs on my machine
-```
-
----
-
 ## ◈ Domains
 
 | Symbol | Domain | Focus |
@@ -98,44 +76,6 @@ graph TD
 
 ---
 
-## ◈ Arsenal
-
-```
- system      Arch Linux · BlackArch
- desktop     Hyprland · Waybar · Wofi · Kitty
- editors     Neovim · Vim
- languages   C · Python
- practice    TryHackMe · HackerRank · CTF
-```
-
----
-
-## ◈ Repositories
-
-| Symbol | Repository | Description |
-|:---:|---|---|
-| ⟁ | [**Algortimy-DatoveStruktury**](https://github.com/d1g1talPr1nce/Algortimy-DatoveStruktury) | Data structures and algorithms from scratch in C |
-| ⟡ | [**University**](https://github.com/d1g1talPr1nce/University) | Cryptology, machine learning, computer security |
-| ❄ | [**Hyprland**](https://github.com/d1g1talPr1nce/Hyprland) | Midnight Ice — my Hyprland dotfiles for Arch Linux |
-
-### 🔭 Currently working on
-
-<!--
-Sem napiš 2–4 skutečné projekty s odkazem na repozitář. Například:
-- [aes-from-scratch](https://github.com/d1g1talPr1nce/aes-from-scratch) — AES-128 implemented in C, tested against NIST vectors
-- [packet-sniffer](https://github.com/d1g1talPr1nce/packet-sniffer) — raw-socket packet parser for Ethernet / IP / TCP
-- [nn-numpy](https://github.com/d1g1talPr1nce/nn-numpy) — neural network with backpropagation derived by hand, NumPy only
--->
-
-```
- ⚿  Cryptography & cryptanalysis experiments
- ⌬  Network protocol analysis
- ◬  Machine learning built from the mathematical foundations up
- ⚑  Labs & challenges
-```
-
----
-
 ## ◈ Labs & Challenges
 
 <p>
@@ -148,17 +88,15 @@ Sem napiš 2–4 skutečné projekty s odkazem na repozitář. Například:
 ## ◈ Signal
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=d1g1talPr1nce&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d1g1talPr1nce&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+  <img height="165" src="./profile-summary-card-output/transparent/3-stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile-summary-card-output/transparent/1-repos-per-language.svg" alt="Top languages" />
 </p>
 
 ---
 
 <div align="center">
 
-```
-·  ·  ·   ⟁   ·  ·  ·
-```
+<sub>·  ·  ·   ⟁   ·  ·  ·</sub>
 
 <sub><i>Every system has a structure. Every structure has a weakness.<br>
 Understanding both is the work.</i></sub>
