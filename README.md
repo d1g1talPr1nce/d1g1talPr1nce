@@ -25,7 +25,7 @@
 ---
 
 ## ◈ Domains
-<div align="center">
+
 | Symbol | Domain | Focus |
 |:---:|---|---|
 | ⚿ | **Cryptography** | Constructions, cryptanalysis, the mathematics of secrecy |
@@ -34,7 +34,6 @@
 | ◬ | **Machine Learning** | Models derived from first principles, not imported |
 | ∿ | **Information Theory** | Entropy, channel capacity, the measure of uncertainty |
 | ∑ | **Mathematics** | The foundation everything else is built on |
-</div>
 
 ### ∑ Mathematics
 
