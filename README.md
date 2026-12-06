@@ -38,13 +38,9 @@
 ### ∑ Mathematics
 
 ```
- ◆  Abstract Algebra          groups, rings, fields — the language of cryptography
- ◆  Number Theory             primes, modular arithmetic, the hardness of problems
- ◆  Graph Theory              structure of networks, paths, connectivity
- ◆  Game Theory               strategy, equilibria, adversarial reasoning
- ◆  Probability & Statistics  uncertainty, inference, randomness
- ◆  Mathematical Analysis     limits, continuity, convergence
- ◆  Optimization              finding the best among the possible
+ ◆ Abstract Algebra ◆ Number Theory ◆ Graph Theory ◆              
+ ◆ Game Theory ◆ Probability & Statistics ◆  
+ ◆ Mathematical Analysis ◆ Optimization ◆              
 ```
 
 ---
