@@ -38,7 +38,7 @@
 ### ∑ Mathematics
 
 ```
- ◆ Abstract Algebra ◆ Number Theory ◆ Graph Theory ◆              
+ ◆ **Abstract Algebra** ◆ Number Theory ◆ Graph Theory ◆              
  ◆ Game Theory ◆ Probability & Statistics ◆  
  ◆ Mathematical Analysis ◆ Optimization ◆              
 ```
