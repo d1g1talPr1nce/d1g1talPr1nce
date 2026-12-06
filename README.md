@@ -37,11 +37,15 @@
 
 ### ∑ Mathematics
 
-```
- ◆ **Abstract Algebra** ◆ Number Theory ◆ Graph Theory ◆              
- ◆ Game Theory ◆ Probability & Statistics ◆  
- ◆ Mathematical Analysis ◆ Optimization ◆              
-```
+<div align="center">
+
+<b>◆ Abstract Algebra ◆ Number Theory ◆ Graph Theory ◆</b>
+
+<b>◆ Game Theory ◆ Probability & Statistics ◆</b>
+
+<b>◆ Mathematical Analysis ◆ Optimization ◆</b>
+
+</div>
 
 ---
 
